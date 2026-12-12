@@ -1,0 +1,8 @@
+streamlit>=1.37
+yfinance
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+# optional: TA-Lib (extra ready-made candlestick patterns)
